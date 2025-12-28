@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Figaro Pho | Fan Page</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body{
+  background:#141414;
+  color:#fff;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+/* NAVBAR */
+.navbar{
+  background:#000;
+}
+.navbar-brand{
+  color:#e50914!important;
+  font-weight:bold;
+  font-size:1.5rem;
+}
+
+/* BANNER */
+.banner{
+  width:100%;
+  max-height:420px;
+  object-fit:cover;
+  border-bottom:4px solid #e50914;
+}
+
+/* TITULOS */
+.section-title{
+  margin:40px 0 15px;
+  font-size:1.4rem;
+  font-weight:bold;
+}
+
+/* DESCRIPCIÓN GENERAL */
+.descripcion{
+  max-width:900px;
+  line-height:1.6;
+  color:#ddd;
+}
+
+/* FILAS NETFLIX */
+.netflix-row{
+  display:flex;
+  gap:12px;
+  overflow-x:auto;
+  padding-bottom:15px;
+}
+.netflix-row::-webkit-scrollbar{display:none}
+
+/* CARDS GENERALES */
+.card-netflix{
+  min-width:260px;
+  background:#1f1f1f;
+  border-radius:6px;
+  padding:15px;
+  cursor:pointer;
+  transition:.3s;
+  border-left:4px solid #e50914;
+}
+.card-netflix:hover{
+  transform:scale(1.07);
+  background:#262626;
+}
+
+/* CAPÍTULOS */
+.capitulo-num{
+  font-size:.85rem;
+  color:#bbb;
+}
+
+/* PERSONAJES */
+.personaje-nombre{
+  font-size:1.1rem;
+  font-weight:bold;
+}
+.personaje-rol{
+  font-size:.85rem;
+  color:#aaa;
+}
+
+/* MODAL */
+.modal-content{
+  background:#181818;
+  color:#fff;
+}
+
+/* FOOTER */
+footer{
+  background:#000;
+  color:#aaa;
+  padding:30px 10px;
+  margin-top:40px;
+  text-align:center;
+  font-size:.9rem;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-dark fixed-top">
+  <div class="container-fluid px-4">
+    <span class="navbar-brand">FIGARO PHO</span>
+  </div>
+</nav>
+
+<!-- BANNER -->
+<img src="banner.jpg" class="banner mt-5" alt="Figaro Pho Banner">
+
+<div class="container-fluid px-4">
+
+<!-- DESCRIPCIÓN GENERAL -->
+<h2 class="section-title">¿De qué trata Figaro Pho?</h2>
+<p class="descripcion">
+Figaro Pho es una serie animada australiana de comedia oscura que sigue la vida de Figaro,
+un niño que sufre fobias extremas e irracionales. Cada episodio representa un miedo distinto:
+a la oscuridad, al agua, a la muerte, a los gérmenes, a las alturas y muchos más.
+La serie utiliza humor negro, exageración visual y un estilo artístico particular
+para mostrar cómo Figaro intenta sobrevivir a su propio pánico constante.
+</p>
+
+<!-- TEMPORADA 1 -->
+<h2 class="section-title">Temporada 1 · 26 capítulos</h2>
+<div class="netflix-row">
+<script>
+const temp1 = [
+"Alturas","Agua","Oscuridad","Gérmenes","Dentistas","Animales","Truenos","Sangre",
+"Enfermedad","Velocidad","Espacios cerrados","Insectos","Fuego","Multitudes",
+"Muerte","Sombras","Ruidos","Comida","Hospitales","Escaleras","Vacunas",
+"Fracaso","Espejos","Soledad","Tiempo","Caídas"
+];
+</script>
+</div>
+
+<!-- TEMPORADA 2 -->
+<h2 class="section-title">Temporada 2 · 26 capítulos</h2>
+<div class="netflix-row">
+<script>
+const temp2 = [
+"Muerte","Agujas","Fracaso","Rechazo","Cambios","Silencio","Sueños",
+"Olvido","Control","Rutina","Confianza","Contacto","Oscuridad profunda",
+"Errores","Responsabilidad","Tiempo","Pérdida","Decisiones","Mentiras",
+"Verdad","Miradas","Pasado","Futuro","Culpa","Caos","Finales"
+];
+</script>
+</div>
+
+<!-- PERSONAJES -->
+<h2 class="section-title">Personajes</h2>
+<div class="netflix-row">
+
+<div class="card-netflix" data-bs-toggle="modal" data-bs-target="#modal"
+data-titulo="Figaro Pho"
+data-texto="Protagonista de la serie. Figaro es un niño extremadamente paranoico, dominado por miedos irracionales que controlan cada aspecto de su vida.">
+<div class="personaje-nombre">Figaro Pho</div>
+<div class="personaje-rol">Protagonista</div>
+</div>
+
+<div class="card-netflix" data-bs-toggle="modal" data-bs-target="#modal"
+data-titulo="Gertie Pho"
+data-texto="Hermana de Figaro. Es alegre, optimista y completamente opuesta a él. No comparte sus miedos.">
+<div class="personaje-nombre">Gertie Pho</div>
+<div class="personaje-rol">Hermana</div>
+</div>
+
+<div class="card-netflix" data-bs-toggle="modal" data-bs-target="#modal"
+data-titulo="Dr. Smith"
+data-texto="Psicólogo de Figaro. Intenta ayudarlo a enfrentar sus miedos, aunque rara vez tiene éxito.">
+<div class="personaje-nombre">Dr. Smith</div>
+<div class="personaje-rol">Psicólogo</div>
+</div>
+
+<div class="card-netflix" data-bs-toggle="modal" data-bs-target="#modal"
+data-titulo="Frank Pho"
+data-texto="Padre de Figaro. Autoritario y poco comprensivo con las fobias de su hijo.">
+<div class="personaje-nombre">Frank Pho</div>
+<div class="personaje-rol">Padre</div>
+</div>
+
+<div class="card-netflix" data-bs-toggle="modal" data-bs-target="#modal"
+data-titulo="Madre de Figaro"
+data-texto="Sobreprotectora y preocupada por el estado mental de Figaro.">
+<div class="personaje-nombre">Madre Pho</div>
+<div class="personaje-rol">Madre</div>
+</div>
+
+</div>
+
+</div>
+
+<!-- MODAL -->
+<div class="modal fade" id="modal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 id="modalTitulo"></h5>
+        <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body" id="modalTexto"></div>
+    </div>
+  </div>
+</div>
+
+<footer>
+Página fan de Figaro Pho · Diseño inspirado en plataformas de streaming<br>
+Trabajo educativo – Sin fines comerciales
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+document.querySelectorAll('.netflix-row script').forEach((s,i)=>{
+  const arr = i===0 ? temp1 : temp2;
+  const row = s.parentElement;
+  arr.forEach((t,idx)=>{
+    row.innerHTML += `
+    <div class="card-netflix" data-bs-toggle="modal" data-bs-target="#modal"
+    data-titulo="Capítulo ${idx+1}"
+    data-texto="Este episodio aborda el miedo de Figaro a ${t.toLowerCase()}, mostrando cómo su paranoia transforma una situación cotidiana en una experiencia extrema.">
+      <div class="capitulo-num">Capítulo ${idx+1}</div>
+      <strong>Miedo a ${t}</strong>
+    </div>`;
+  });
+  s.remove();
+});
+
+document.getElementById('modal').addEventListener('show.bs.modal',e=>{
+  const b=e.relatedTarget;
+  modalTitulo.textContent=b.dataset.titulo;
+  modalTexto.textContent=b.dataset.texto;
+});
+</script>
+
+</body>
+</html>
